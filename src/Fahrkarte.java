@@ -1,4 +1,4 @@
-public class Fahrkarte {
+public abstract class Fahrkarte {
     private double preis;
     private boolean gueltig ;
     protected static double[] preisstufen = {1.8,2.9,3.8,5.6};
@@ -21,4 +21,7 @@ public class Fahrkarte {
     public String toString(){
         return "Fahrpreis" + preis + " Euro";
     }
+    public abstract boolean nutzen();
+
+
 }

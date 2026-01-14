@@ -11,4 +11,10 @@ public class Mehrfahrtenkarte extends Fahrkarte
     public String toString() {
         return super.toString() + "Anzahl verbleibende Fahrten: " + AnzahlFahrten;
     }
+
+    @Override
+    public boolean nutzen() {
+        if(AnzahlFahrten>=1)return true;
+        return false;
+    }
 }

@@ -13,4 +13,8 @@ public class  EinzelFahrkarte extends Fahrkarte {
     public String toString() {
         return super.toString() + "Fahrkarte ist entwertet!";
     }
+    public boolean nutzen(){
+        if(isGueltig()== true) return true;
+        return false;
+    }
 }
