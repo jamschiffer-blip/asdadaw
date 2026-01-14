@@ -18,4 +18,7 @@ public class Fahrkarte {
     public boolean isGueltig() {
         return gueltig;
     }
+    public String toString(){
+        return "Fahrpreis" + preis + " Euro";
+    }
 }
