@@ -1,4 +1,4 @@
-public class Mehrfahrtenkarte extends Fahrkarte
+public class Mehrfahrtenkarte extends Fahrkarte implements Rueckfahrt
 {
     private int AnzahlFahrten;
     public Mehrfahrtenkarte(double preis,int AnzahlFahrten)
@@ -14,7 +14,20 @@ public class Mehrfahrtenkarte extends Fahrkarte
 
     @Override
     public boolean nutzen() {
-        if(AnzahlFahrten>=1)return true;
+        if(AnzahlFahrten>=1){
+            AnzahlFahrten = AnzahlFahrten -1;
+            return true;
+        }
+        return false;
+    }
+
+    @Override
+    public boolean nutzen(boolean Rueckfahrt) {
+        if(AnzahlFahrten>=2){
+            nutzen();
+            nutzen();
+            return true;
+        }
         return false;
     }
 }
