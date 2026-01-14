@@ -6,4 +6,9 @@ public class Mehrfahrtenkarte extends Fahrkarte
         super(preis);
         this.AnzahlFahrten = AnzahlFahrten;
     }
+
+    @Override
+    public String toString() {
+        return super.toString() + "Anzahl verbleibende Fahrten: " + AnzahlFahrten;
+    }
 }

@@ -8,4 +8,9 @@ public class  EinzelFahrkarte extends Fahrkarte {
     public EinzelFahrkarte(int preisstufe) {
         super(preisstufen[preisstufe-1]);
     }
+
+    @Override
+    public String toString() {
+        return super.toString() + "Fahrkarte ist entwertet!";
+    }
 }
