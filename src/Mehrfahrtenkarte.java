@@ -1,0 +1,9 @@
+public class Mehrfahrtenkarte extends Fahrkarte
+{
+    private int AnzahlFahrten;
+    public Mehrfahrtenkarte(double preis,int AnzahlFahrten)
+    {
+        super(preis);
+        this.AnzahlFahrten = AnzahlFahrten;
+    }
+}
